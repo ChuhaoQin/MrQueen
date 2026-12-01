@@ -145,7 +145,7 @@ window.PROFILE_CONTENT = {
     {
       "date": "2026-12-01",
       "label": "Dec 2026",
-      "text": "Good news! Our paper <strong>Decentralized Planning-Coordination Refinement</strong> has been accepted by <strong>AAAI 2027</strong>!"
+      "text": "Good news! My paper <strong>Decentralized Planning-Coordination Refinement</strong> has been accepted by <strong>AAAI 2027</strong>!"
     },
     {
       "date": "2026-12-01",
