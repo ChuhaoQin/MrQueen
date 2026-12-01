@@ -143,9 +143,14 @@ window.PROFILE_CONTENT = {
   ],
   "news": [
     {
-      "date": "2026-07-30",
-      "label": "Jul 2026",
-      "text": "Our <a href=\"https://arxiv.org/abs/2607.27946\" target=\"_blank\" rel=\"noopener noreferrer\">Argonaut preprint</a> is available: interactive visual exploration for distributed optimization."
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "text": "Good news! Our paper <strong>Decentralized Planning-Coordination Refinement</strong> has been accepted by <strong>AAAI 2027</strong>!"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Dec 2026",
+      "text": "Our paper, <a href=\"https://ieeexplore.ieee.org/document/11767786\" target=\"_blank\" rel=\"noopener noreferrer\">Argonaut: Interactive Visual Exploration for Distributed Optimization</a>, is published at <strong>ACSOS-C 2026</strong>!"
     },
     {
       "date": "2026-01",
